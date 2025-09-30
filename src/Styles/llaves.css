@@ -1,0 +1,90 @@
+#llave {
+    background-color: rgba(255, 255, 255, 0);
+    width: 90%;
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 20px;
+    font-family: var(--font3);
+}
+
+.equipo-puntaje-llave {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: calc(50% - 4px);
+    background-color: white;
+}
+
+/* Estilo para el primer elemento */
+.equipo-puntaje-llave:first-child {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* Estilo para el último elemento */
+.equipo-puntaje-llave:last-child {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.equipo-llave {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-inline: 20px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.puntos-llave {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 3px solid black;
+}
+
+.puntos-llave input {
+    width: 90%;
+    height: 50%;
+    border: none;
+    background-color: transparent;
+    font-family: var(--font3);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.equipo-llave select {
+    width: 90%;
+    height: 50%;
+    border: none;
+    background-color: transparent;
+    font-family: var(--font3);
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+}
+
+/* Aplicar espejo solo cuando la orientación es "right" */
+#llave.espejo {
+    transform: scaleX(-1);
+}
+
+/* Aplicar espejo solo al texto cuando la orientación es "right" */
+#llave.espejo .equipo-puntaje-llave p,
+#llave.espejo .puntos-llave h2 {
+    transform: scaleX(-1);
+    text-align: right;
+}
+
+#llave.espejo .puntos-llave input,
+#llave.espejo .equipo-puntaje-llave select {
+    transform: scaleX(-1);
+    text-align: right;
+}

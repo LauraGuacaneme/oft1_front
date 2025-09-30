@@ -1,0 +1,86 @@
+#grupo {
+    background-color: rgba(255, 255, 255, 0);
+    width: 90%;
+    height: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 20px;
+    font-family: var(--font3);
+}
+  
+#equipo-puntaje {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: calc(20% - 4px);
+    background-color: white;
+}
+  
+/* Estilo para el primer elemento */
+#equipo-puntaje:first-child {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+  
+/* Estilo para el último elemento */
+#equipo-puntaje:last-child {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+  
+#equipo {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-inline: 20px;
+    font-size: 17px;
+    font-weight: 600;
+}
+  
+#puntos {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 3px solid black;
+}
+  
+/* Aplicar espejo solo cuando grupo es B */
+#grupo.espejo {
+    transform: scaleX(-1);
+}
+  
+
+/* Estilos para el texto */
+#equipo p,
+#puntos h2 {
+    transform: scaleX(1); /* Predeterminado: sin espejo */
+}
+
+#puntos input{
+    transform: scaleX(1); /* Predeterminado: sin espejo */
+    width: 90%;
+    height: 50%;
+    background-color: transparent;
+    border: none;
+    text-align: center;
+    font-family: var(--font3);
+    font-size: 22px;
+    font-weight: bold;
+}
+  
+#grupo.espejo #equipo p,
+#grupo.espejo #puntos h2 {
+    transform: scaleX(-1); /* Aplicar espejo solo al texto cuando grupo es B */
+    text-align: right;
+}
+
+#grupo.espejo #puntos input{
+    transform: scaleX(-1); /* Aplicar espejo solo al texto cuando grupo es B */
+}
+  

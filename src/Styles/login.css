@@ -1,0 +1,221 @@
+/*
+  --font1: 'Big Shoulders Text', cursive;
+  --font2: 'Big Shoulders Display', cursive;
+  --font3: 'Dosis', sans-serif;
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#content {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 90px);
+  background-color: rgba(127, 255, 212, 0);
+  justify-content: center;
+}
+
+.title {
+  display: flex;
+  width: 100%;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+  align-content: center;
+  justify-content: center;
+  color: whitesmoke;
+  font-family: var(--font2);
+  font-size: 40px;
+  background-color: rgba(0, 0, 255, 0);
+}
+
+.formul {
+  display: flex;
+  align-items: center;
+  height: 70%;
+  width: 100%;
+  background-color: rgba(165, 42, 42, 0);
+}
+
+.login-form {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  align-items: center;
+  height: 70%;
+  width: 60%;
+  border-style: solid;
+  border-color: whitesmoke;
+  border-width: 3px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 5px rgba(245, 245, 245, 0.6),
+    0 0 5px rgba(245, 245, 245, 0.6);
+}
+
+.usr,
+.passwrd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20%;
+  width: 85%;
+  padding-left: 1rem;
+  color: whitesmoke;
+  font-size: 26px;
+  font-family: var(--font3);
+  font-weight: bold;
+  border-style: solid;
+  border-color: whitesmoke;
+  border-width: 3px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 3px rgba(245, 245, 245, 0.6),
+    0 0 3px rgba(245, 245, 245, 0.6);
+  background-color: rgba(127, 255, 212, 0);
+}
+
+.usr input,
+.passwrd input {
+  height: 80%;
+  width: 75%;
+  margin-left: 2.5%;
+  padding-left: 2.5%;
+  color: whitesmoke;
+  font-family: var(--font3);
+  font-size: 26px;
+  background-color: black;
+  border-style: none;
+  background-color: rgba(255, 228, 196, 0);
+  margin-right: 5%;
+}
+
+.passwrd input::placeholder,
+.usr input::placeholder {
+  font-family: var(--font3);
+  color: lightgray;
+}
+
+.passwrd input:focus,
+.usr input:focus {
+  outline: none;
+}
+
+.see {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 80%;
+  margin-right: 2.5%;
+  margin-left: 5%;
+  background-color: black;
+  border-style: none;
+}
+.see:hover {
+  cursor: pointer;
+}
+
+.see img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.mascot-l,
+.mascot-r {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  height: 100%;
+}
+
+.mascot-l img,
+.mascot-r img {
+  width: 90%;
+  height: auto;
+}
+
+.enter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20%;
+  height: 20%;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  padding: 3px;
+  background: linear-gradient(to right, #ff3232, #42a1eb);
+  box-shadow: 0px 0px 10px 0px white;
+  transition: 200ms;
+  text-decoration: none;
+}
+
+.enter h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font2);
+  font-size: 24px;
+  background: rgb(0, 0, 0);
+  border-radius: 17px;
+  height: calc(100%);
+  width: calc(100%);
+  transition: 200ms;
+}
+
+.enter:hover {
+  box-shadow: 0px 0px 25px 0px white;
+  background: linear-gradient(to right, #ffffff, #ffffff);
+  transition: 200ms;
+  cursor: pointer;
+}
+
+.enter h2:hover {
+  font-size: 27px;
+  transition: 200ms;
+}
+
+/* @keyframes ingresar {
+  0% {  background-image: linear-gradient(90deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.12rem; box-shadow: 0 0 5px 1.5px linear-gradient(97.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1))}
+  2.5% {  background-image: linear-gradient(97.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.125rem; box-shadow: 0 0 5px 1.5px linear-gradient(97.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1))}
+  5% {  background-image: linear-gradient(105deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.175rem; box-shadow: 0 0 5px 1.5px rgba(245, 245, 245, 0.800)}
+  7.5% {  background-image: linear-gradient(112.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem; box-shadow: 0 0 5px 1.5px linear-gradient(97.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1))}
+  10% {  background-image: linear-gradient(120deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  12.5% {  background-image: linear-gradient(127.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  15% {  background-image: linear-gradient(135deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  17.5% {  background-image: linear-gradient(142.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  20% {  background-image: linear-gradient(150deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  22.5% {  background-image: linear-gradient(157.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  25% {  background-image: linear-gradient(165deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  27.5% {  background-image: linear-gradient(172.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  30% {  background-image: linear-gradient(180deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  32.5% {  background-image: linear-gradient(187.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  35% {  background-image: linear-gradient(195deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  37.5% {  background-image: linear-gradient(202.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  40% {  background-image: linear-gradient(210deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  42.5% {  background-image: linear-gradient(217.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  45% {  background-image: linear-gradient(225deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  47.5% {  background-image: linear-gradient(232.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  50% {  background-image: linear-gradient(240deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  52.5% {  background-image: linear-gradient(247.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  55% {  background-image: linear-gradient(255deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  57.5% {  background-image: linear-gradient(262.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  60% {  background-image: linear-gradient(270deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  62.5% {  background-image: linear-gradient(277.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  65% {  background-image: linear-gradient(285deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  67.5% {  background-image: linear-gradient(292.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  70% {  background-image: linear-gradient(300deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  72.5% {  background-image: linear-gradient(307.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  75% {  background-image: linear-gradient(315deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  77.5% {  background-image: linear-gradient(322.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  80% {  background-image: linear-gradient(330deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  82.5% {  background-image: linear-gradient(337.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  85% {  background-image: linear-gradient(345deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  87.5% {  background-image: linear-gradient(352.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  90% {  background-image: linear-gradient(360deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.2rem;}
+  92.5% {  background-image: linear-gradient(22.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.175rem; box-shadow: 0 0 5px 1.5px rgba(245, 245, 245, 0.600)}
+  95% {  background-image: linear-gradient(45deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.15rem; box-shadow: 0 0 5px 1.5px rgba(245, 245, 245, 0.700)}
+  97.5% {  background-image: linear-gradient(67.5deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.125rem; box-shadow: 0 0 5px 1.5px rgba(245, 245, 245, 0.800)}
+  100% {  background-image: linear-gradient(90deg, rgba(255, 41, 41, 1), rgba(0, 240, 255, 1)); padding: 0.12rem; box-shadow: 0 0 5px 1.5px rgba(245, 245, 245, 0.900)}
+}  */

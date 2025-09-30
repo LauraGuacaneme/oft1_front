@@ -1,0 +1,71 @@
+#teams-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(252, 255, 86, 0);
+  height: calc(100vh - 200px);
+  justify-content: space-evenly;
+}
+
+.gridTeam-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  /* justify-content: center; */
+  justify-items: center;
+  gap: 10px;
+  height: 80%;
+  width: 90%;
+  background-color: rgba(188, 143, 143, 0);
+  margin-inline: 6%;
+}
+
+.gridTeam-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: space-around; */
+  justify-content: space-around;
+  padding: 100px; /* Espacio interno en las celdas */
+  padding-top: 5px;
+}
+
+#sortTeams-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  height: 7%;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  padding: 3px;
+  background: linear-gradient(to right, #ff3232, #42a1eb);
+  box-shadow: 0px 0px 10px 0px white;
+  transition: 200ms;
+  text-decoration: none;
+}
+
+#sortTeams-button h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font2);
+  font-size: 24px;
+  background: rgb(0, 0, 0);
+  border-radius: 17px;
+  height: calc(100%);
+  width: calc(100%);
+  transition: 200ms;
+}
+
+#sortTeams-button:hover {
+  box-shadow: 0px 0px 25px 0px white;
+  transition: 200ms;
+  cursor: pointer;
+}
+
+#sortTeams-button:hover h2 {
+  font-size: 27px;
+  transition: 200ms;
+}

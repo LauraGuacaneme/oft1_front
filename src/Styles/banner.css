@@ -1,0 +1,135 @@
+#banner-container {
+    display: flex;
+    width: 100vw;
+    height: 90px;
+    background-color: black;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25); 
+}
+
+/* #logo {
+    display: flex;
+    font-family: var(--font1);
+    color: white;
+    font-size: 30px;
+} */
+
+#logo {
+    display: flex;
+    font-family: var(--font1);
+    color: white;
+    font-size: 30px;
+    height: 90px;
+}
+
+#logo-out {
+    margin-right: 20px;
+    text-shadow: 0px 0px 30px #42A1EB; 
+    cursor:default;
+}
+
+#logo-xviii {
+    text-shadow: 0px 0px 30px #FF3232; 
+    cursor:default;
+}
+
+.sections-banner {
+    font-family: var(--font2);
+    color: white;
+    text-decoration: none;
+    transition: 200ms;
+}
+
+.sections-banner:hover{
+    text-shadow: 0px 0px 10px white; 
+    transition: 200ms;
+}
+
+#button-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10%;
+    height: 60%;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 3px;
+    background: linear-gradient(to right, #FF3232, #42A1EB); 
+    box-shadow: 0px 0px 10px 0px white; 
+    transition: 200ms;
+    text-decoration: none;
+}
+
+#button-login h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font2);
+    font-size: 24px;
+    background: rgb(0, 0, 0);
+    border-radius: 17px;
+    height: calc(100%);
+    width: calc(100%);
+    transition: 200ms;
+}
+
+#button-login:hover {
+    box-shadow: 0px 0px 25px 0px white; 
+    background: linear-gradient(to right, #ffffff, #ffffff); 
+    transition: 200ms;
+    cursor: pointer;
+}
+
+#button-login:hover h2 {
+    font-size: 27px;
+    transition: 200ms;
+}
+
+#user-container {
+    display: flex;
+    border-radius: 20px;
+    border: 3px solid white;
+    width: 15%;
+    height: 60%;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 0px #FFFDFD; 
+}
+
+#user-name {
+    display: flex;
+    font-family: var(--font2);
+    color: white;
+    border-right: 3px solid white;
+    width: 80%;
+    height: 100%;
+    background-color: #00eeff00;
+    justify-content: center;
+    align-items: center;
+}
+
+#button-logout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 100%;
+    background-color: #ff323200;
+    border: none;
+    cursor: pointer;
+}
+
+#button-logout img {
+    width: auto;
+    height: 50%;
+    transition: 100ms;
+}
+
+#button-logout:hover img {
+    width: auto;
+    height: 55%;
+    filter: drop-shadow(0 0 10px #FFFDFD); 
+    transition: 100ms;
+}
